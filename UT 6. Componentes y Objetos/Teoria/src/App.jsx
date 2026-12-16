@@ -1,9 +1,9 @@
-import Galeria from "./components/Galeria";
-import { ColFotos } from "./components/ColFotos";
+import FormControlado from "./components/FormularioControlado";
 function App() {
   return (
-    <div className="App">
-      <Galeria fotos={ColFotos} />
+    <div>
+      <FormControlado></FormControlado>
     </div>
   );
 }
+export default App;
